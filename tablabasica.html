@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Registro para la Jornada Académica</title>
+</head>
+<body>
+
+  <h1>Registro para la Jornada Académica</h1>
+
+  <form action="#" method="post">
+    <table border="1" cellpadding="8" cellspacing="0">
+
+      <!-- Nombre -->
+      <tr>
+        <td><label for="nombre">Nombre del Participante:</label></td>
+        <td><input type="text" id="nombre" name="nombre" required></td>
+      </tr>
+
+      <!-- Correo -->
+      <tr>
+        <td><label for="correo">Correo Electrónico:</label></td>
+        <td><input type="email" id="correo" name="correo" required></td>
+      </tr>
+
+      <!-- Facultad -->
+      <tr>
+        <td><label for="facultad">Facultad:</label></td>
+        <td>
+          <select id="facultad" name="facultad" required>
+            <option value="">--Seleccione--</option>
+            <option value="Ciencias">Ciencias</option>
+            <option value="Ingeniería">Ingeniería</option>
+            <option value="Humanidades">Humanidades</option>
+            <option value="Salud">Salud</option>
+            <option value="Otra">Otra</option>
+          </select>
+        </td>
+      </tr>
+
+      <!-- Nivel Académico -->
+      <tr>
+        <td><label>Nivel Académico:</label></td>
+        <td>
+          <input type="radio" id="pregrado" name="nivel" value="Pregrado" required>
+          <label for="pregrado">Pregrado</label><br>
+          <input type="radio" id="maestria" name="nivel" value="Maestría">
+          <label for="maestria">Maestría</label><br>
+          <input type="radio" id="doctorado" name="nivel" value="Doctorado">
+          <label for="doctorado">Doctorado</label>
+        </td>
+      </tr>
+
+      <!-- Temas de Interés -->
+      <tr>
+        <td><label>Temas de Interés:</label></td>
+        <td>
+          <input type="checkbox" id="investigacion" name="temas" value="Investigación">
+          <label for="investigacion">Investigación</label><br>
+          <input type="checkbox" id="innovacion" name="temas" value="Innovación">
+          <label for="innovacion">Innovación</label><br>
+          <input type="checkbox" id="virtual" name="temas" value="Educación Virtual">
+          <label for="virtual">Educación Virtual</label>
+        </td>
+      </tr>
+
+      <!-- Materiales Digitales -->
+      <tr>
+        <td><label for="materiales">¿Desea recibir materiales digitales?</label></td>
+        <td>
+          <input type="checkbox" id="materiales" name="materiales" value="Sí">
+        </td>
+      </tr>
+
+      <!-- Observaciones -->
+      <tr>
+        <td><label for="observaciones">Observaciones:</label></td>
+        <td>
+          <textarea id="observaciones" name="observaciones" rows="4" cols="40"></textarea>
+        </td>
+      </tr>
+
+      <!-- Botones -->
+      <tr>
+        <td colspan="2" style="text-align:center;">
+          <input type="submit" value="Registrar">
+          <input type="reset" value="Restablecer">
+        </td>
+      </tr>
+
+    </table>
+  </form>
+
+</body>
+</html>

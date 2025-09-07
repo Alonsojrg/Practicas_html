@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscripción al Evento Universitario</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f9;
+            color: #333;
+            line-height: 1.6;
+            margin: 20px;
+        }
+        .form-container {
+            max-width: 600px;
+            margin: auto;
+            padding: 20px;
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        h1 {
+            text-align: center;
+            color: #444;
+        }
+        .form-group {
+            margin-bottom: 15px;
+        }
+        label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+        input[type="text"],
+        input[type="email"],
+        select,
+        textarea {
+            width: 100%;
+            padding: 8px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            box-sizing: border-box; /* Importante para que el padding no afecte el ancho total */
+        }
+        .radio-group label,
+        .checkbox-group label {
+            font-weight: normal;
+        }
+        .radio-group input,
+        .checkbox-group input {
+            margin-right: 5px;
+        }
+        .button-group {
+            text-align: center;
+            margin-top: 20px;
+        }
+        input[type="submit"],
+        input[type="reset"] {
+            background-color: #0056b3;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 16px;
+            margin: 0 10px;
+        }
+        input[type="reset"] {
+            background-color: #6c757d;
+        }
+        input[type="submit"]:hover {
+            background-color: #004494;
+        }
+        input[type="reset"]:hover {
+            background-color: #5a6268;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="form-container">
+        <h1>Formulario de Inscripción al Evento</h1>
+
+        <form action="#" method="POST">
+
+            <div class="form-group">
+                <label for="nombre">Nombre Completo:</label>
+                <input type="text" id="nombre" name="nombre_completo" placeholder="Escribe tu nombre y apellido" required>
+            </div>
+
+            <div class="form-group">
+                <label for="correo">Correo Electrónico Institucional:</label>
+                <input type="email" id="correo" name="email_usuario" placeholder="ejemplo@universidad.edu" required>
+            </div>
+
+            <div class="form-group radio-group">
+                <label>Año que Cursa:</label>
+                <input type="radio" id="primer_ano" name="ano_academico" value="1" required> <label for="primer_ano">Primer Año</label><br>
+                <input type="radio" id="segundo_ano" name="ano_academico" value="2"> <label for="segundo_ano">Segundo Año</label><br>
+                <input type="radio" id="tercer_ano" name="ano_academico" value="3+"> <label for="tercer_ano">Tercer Año o Superior</label><br>
+            </div>
+
+            <div class="form-group">
+                <label for="carrera">Carrera:</label>
+                <select id="carrera" name="carrera_seleccionada">
+                    <option value="" disabled selected>-- Selecciona tu carrera --</option>
+                    <option value="software">Ingeniería de Software</option>
+                    <option value="civil">Ingeniería Civil</option>
+                    <option value="medicina">Medicina</option>
+                    <option value="derecho">Derecho</option>
+                    <option value="otra">Otra</option>
+                </select>
+            </div>
+
+            <div class="form-group checkbox-group">
+                <label>Talleres de Interés (Opcional):</label>
+                <input type="checkbox" id="taller_ia" name="talleres" value="ia"> <label for="taller_ia">Inteligencia Artificial</label><br>
+                <input type="checkbox" id="taller_web" name="talleres" value="web"> <label for="taller_web">Desarrollo Web Avanzado</label><br>
+                <input type="checkbox" id="taller_robotica" name="talleres" value="robotica"> <label for="taller_robotica">Robótica</label><br>
+            </div>
+
+            <div class="form-group checkbox-group">
+                <input type="checkbox" id="certificado" name="requiere_certificado" value="si">
+                <label for="certificado">¿Requiere Certificado de Asistencia?</label>
+            </div>
+
+            <div class="form-group">
+                <label for="comentarios">Comentarios Adicionales:</label>
+                <textarea id="comentarios" name="comentarios_adicionales" rows="4" placeholder="Si tienes alguna duda o necesitas alguna adaptación, escríbelo aquí..."></textarea>
+            </div>
+
+            <div class="button-group">
+                <input type="submit" value="Inscribirse">
+                <input type="reset" value="Limpiar">
+            </div>
+
+        </form>
+    </div>
+
+</body>
+</html>

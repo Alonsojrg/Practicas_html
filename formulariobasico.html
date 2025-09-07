@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Formulario de Inscripción al Evento</title>
+</head>
+<body>
+
+  <h1>Formulario de Inscripción al Evento</h1>
+
+  <form action="#" method="post">
+
+    <!-- Nombre Completo -->
+    <label for="nombre">Nombre Completo:</label><br>
+    <input type="text" id="nombre" name="nombre" required><br><br>
+
+    <!-- Correo Electrónico Institucional -->
+    <label for="correo">Correo Electrónico Institucional:</label><br>
+    <input type="email" id="correo" name="correo" required><br><br>
+
+    <!-- Año que Cursa -->
+    <p>Año que Cursa:</p>
+    <input type="radio" id="primer" name="anio" value="Primer Año" required>
+    <label for="primer">Primer Año</label><br>
+    <input type="radio" id="segundo" name="anio" value="Segundo Año">
+    <label for="segundo">Segundo Año</label><br>
+    <input type="radio" id="tercero" name="anio" value="Tercer Año o Superior">
+    <label for="tercero">Tercer Año o Superior</label><br><br>
+
+    <!-- Carrera -->
+    <label for="carrera">Carrera:</label><br>
+    <select id="carrera" name="carrera" required>
+      <option value="">--Seleccione una opción--</option>
+      <option value="Ingeniería de Software">Ingeniería de Software</option>
+      <option value="Ingeniería Civil">Ingeniería Civil</option>
+      <option value="Medicina">Medicina</option>
+      <option value="Derecho">Derecho</option>
+      <option value="Otra">Otra</option>
+    </select><br><br>
+
+    <!-- Talleres de Interés -->
+    <p>Talleres de Interés (Opcional):</p>
+    <input type="checkbox" id="ia" name="talleres" value="Inteligencia Artificial">
+    <label for="ia">Inteligencia Artificial</label><br>
+    <input type="checkbox" id="web" name="talleres" value="Desarrollo Web Avanzado">
+    <label for="web">Desarrollo Web Avanzado</label><br>
+    <input type="checkbox" id="robotica" name="talleres" value="Robótica">
+    <label for="robotica">Robótica</label><br><br>
+
+    <!-- Certificado de Asistencia -->
+    <input type="checkbox" id="certificado" name="certificado" value="Sí">
+    <label for="certificado">¿Requiere Certificado de Asistencia?</label><br><br>
+
+    <!-- Comentarios Adicionales -->
+    <label for="comentarios">Comentarios Adicionales:</label><br>
+    <textarea id="comentarios" name="comentarios" rows="5" cols="40"></textarea><br><br>
+
+    <!-- Botones -->
+    <input type="submit" value="Inscribirse">
+    <input type="reset" value="Limpiar">
+
+  </form>
+
+</body>
+</html>
